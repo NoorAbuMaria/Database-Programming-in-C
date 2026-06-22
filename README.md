@@ -1,3 +1,4 @@
+```markdown
 # Custom Database Management System (DBMS) Simulation
 
 **Author:** Noor Abu Maria  
@@ -42,8 +43,10 @@ To compile and run the C program, you will need:
 ```
 
 3. Execute the compiled program:
-bash
+```bash
 ./dbms_simulation
+
+```
 
 
 
@@ -60,3 +63,6 @@ Follow the on-screen numeric prompts to navigate through the sub-menus and execu
 
 Special thanks to the HTU faculty and Dr. Samir Tartir for the guidance provided throughout the Database Programming course.
 
+```
+
+```
