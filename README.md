@@ -1,4 +1,3 @@
-```markdown
 # Custom Database Management System (DBMS) Simulation
 
 **Author:** Noor Abu Maria  
@@ -37,18 +36,12 @@ To compile and run the C program, you will need:
 
 1. Open a terminal and navigate to the project directory.
 2. Compile the source code using `gcc` and link the pthread library:
-   ```bash
+   bash
    gcc Final_Project_Code.c -o dbms_simulation -lpthread
 
-```
-
 3. Execute the compiled program:
-```bash
-./dbms_simulation
-
-```
-
-
+   bash
+   ./dbms_simulation
 
 ## Usage Instructions
 
@@ -62,7 +55,3 @@ Follow the on-screen numeric prompts to navigate through the sub-menus and execu
 ## Acknowledgments
 
 Special thanks to the HTU faculty and Dr. Samir Tartir for the guidance provided throughout the Database Programming course.
-
-```
-
-```
